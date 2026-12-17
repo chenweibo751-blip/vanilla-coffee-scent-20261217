@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Velvet espresso room scent: exact quantities, room use only."""
+"""Velvet espresso room scent: exact quantities, room use only.
+
+Revision: quantities stay exact so the simmer is repeatable.
+"""
 
 import os
 from pathlib import Path
